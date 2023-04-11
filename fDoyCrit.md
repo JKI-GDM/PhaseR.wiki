@@ -1,12 +1,12 @@
 Determination of optimal quantiles and days of the year (critical DOY) on which quantiles of phase-specific temperature sums are exceeded
 
 ## Source
-https://github.com/EMRAgit/fPHASE/blob/master/function/fDoyCrit.R
+https://github.com/JKI-GDM/fPHASE/blob/master/function/fDoyCrit.R
 
 ## Parameters
-* TEMP.PHENO -> result from function [fTeffSum](https://github.com/EMRAgit/fPHASE/wiki/fTeffSum)
-* PHASE -> [DWD phase ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPhase.txt)
-* PLANT -> [DWD crop type ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPlant.txt)
+* TEMP.PHENO -> result from function [fTeffSum](https://github.com/JKI-GDM/fPHASE/wiki/fTeffSum)
+* PHASE -> [DWD phase ID](https://github.com/JKI-GDM/fPHASE/blob/master/input/NamesPhase.txt)
+* PLANT -> [DWD crop type ID](https://github.com/JKI-GDM/fPHASE/blob/master/input/NamesPlant.txt)
 * YEAR -> year of observation
 * OUT.DIR -> directory of filtering result
 * Q1 -> start of the quantile intervall
@@ -27,8 +27,8 @@ https://github.com/EMRAgit/fPHASE/blob/master/function/fDoyCrit.R
   - LAT -> Latitude ([EPSG 4326](https://spatialreference.org/ref/epsg/4326/))
   - STATION_ID -> ID of a phenological observation station
   - YEAR -> year of observation
-  - PHASE -> [DWD phase ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPhase.txt)
-  - PLANT -> [DWD crop type ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPlant.txt)
+  - PHASE -> [DWD phase ID](https://github.com/JKI-GDM/fPHASE/blob/master/input/NamesPhase.txt)
+  - PLANT -> [DWD crop type ID](https://github.com/JKI-GDM/fPHASE/blob/master/input/NamesPlant.txt)
   - DATE -> date of a beginning phenological phase
   - DOY ->  day of the year of a beginning phenological phase
   - DOY_start -> starting DOY, from which temperature sums are calculated
