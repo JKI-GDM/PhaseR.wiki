@@ -4,11 +4,11 @@ Calculation of effective temperatures and temperature summation
 * Before the actual temperature summation, plant-specific base temperatures are substracted, negative temperatures are deleted and the remaining temperature values are weighted by a day length factor. 
 
 ## Source
-https://github.com/EMRAgit/fPHASE/blob/master/function/fTeffSum.R
+https://github.com/JKI-GDM/fPHASE/blob/master/function/fTeffSum.R
 
 ## Parameters
-* TEMP.GRID -> result from function [fPhaseStation](https://github.com/EMRAgit/fPHASE/wiki/fPhaseStation)
-* PHASE.STATION -> result from function [fLoadTemp](https://github.com/EMRAgit/fPHASE/wiki/fLoadTemp)
+* TEMP.GRID -> result from function [fPhaseStation](https://github.com/JKI-GDM/fPHASE/wiki/fPhaseStation)
+* PHASE.STATION -> result from function [fLoadTemp](https://github.com/JKI-GDM/fPHASE/wiki/fLoadTemp)
 
 ## Output
 Shape file of phase-specific daily temperatures and temperature sums
@@ -17,8 +17,8 @@ Shape file of phase-specific daily temperatures and temperature sums
 * LAT -> Latitude ([EPSG 4326](https://spatialreference.org/ref/epsg/4326/))
 * STATION -> ID of a phenological observation station
 * YEAR -> year of observation
-* PHASE -> [DWD phase ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPhase.txt)
-* PLANT -> [DWD crop type ID](https://github.com/EMRAgit/fPHASE/blob/master/input/NamesPlant.txt)
+* PHASE -> [DWD phase ID](https://github.com/JKI-GDM/fPHASE/blob/master/input/NamesPhase.txt)
+* PLANT -> [DWD crop type ID](https://github.com/JKI-GDM/fPHASE/blob/master/input/NamesPlant.txt)
 * DATE -> date of a beginning phenological phase
 * DOY ->  day of the year of a beginning phenological phase
 * DOY_start -> starting DOY, from which temperature sums are calculated
