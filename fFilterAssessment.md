@@ -1,7 +1,7 @@
 Assessment of filtered observation variants by relating pearson correlation metric (COR), sample number (SN) and optional mean absolute error (MAE=TRUE)
 
 ## Source
-https://github.com/JKI-GDM/fPHASE/blob/master/function/fFilterAssessment.R
+https://github.com/JKI-GDM/PhaseR/blob/master/function/fFilterAssessment.R
 
 ## Parameters
 * IN.DIR -> directory of files containing accuracy metrics (result from function [fDoyCrit](https://github.com/EMRAgit/fPHASE/wiki/fDoyCrit))
