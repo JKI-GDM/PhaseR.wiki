@@ -1,7 +1,7 @@
 Extract best filtered observation variant
 
 ## Source
-https://github.com/JKI-GDM/fPHASE/blob/master/function/fOptShp.R
+https://github.com/JKI-GDM/PhaseR/blob/master/function/fOptShp.R
 
 ## Parameters
 * SHP.DIR -> directory containing DOY[PLANT]-[PHASE]_[YEAR]_FSTD[F.STD].shp result from function [fDoyCrit](https://github.com/FLFgit/PhaseR/wiki/fDoyCrit/))
