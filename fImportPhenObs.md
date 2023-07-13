@@ -1,7 +1,7 @@
 Import plant-specific phenological observations as result from the function fDownloadPhenObs()
 
 ## Source
-https://github.com/JKI-GDM/fPHASE/blob/master/function/fImportPhenObs.R
+https://github.com/JKI-GDM/PhaseR/blob/master/function/fImportPhenObs.R
 
 ## Parameters
 * IN.DIR -> directory with downloaded phenological observations
