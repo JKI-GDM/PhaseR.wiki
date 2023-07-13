@@ -1,7 +1,7 @@
 Download [phenological observations](https://github.com/JKI-GDM/fPHASE/blob/master/input/DESCRIPTION_obsgermany_phenology_annual_reporters_crops_historical_en.pdf) from the [DWD Climate Data Centre](https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/) (CDC)
 
 ## Source
-https://github.com/JKI-GDM/fPHASE/blob/master/function/fDownloadPhenObs.R
+https://github.com/JKI-GDM/PhaseR/blob/master/function/fDownloadPhenObs.R
 
 ## Parameters
 * PLANT -> DWD [crop type ID](https://github.com/JKI-GDM/fPHASE/blob/master/_input/AvailablePhases.txt)
