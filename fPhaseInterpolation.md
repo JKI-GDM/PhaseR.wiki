@@ -1,11 +1,11 @@
 Interpolation of filtered optimal phenological observations
 
 ## Source
-https://github.com/JKI-GDM/fPHASE/blob/master/function/fPhaseInterpolation.R
+https://github.com/JKI-GDM/PhaseR/blob/master/function/fPhaseInterpolation.R
 
 ## Parameters
-* PLANT -> [DWD crop type ID](https://github.com/JKI-GDM/fPHASE/blob/master/input/NamesPlant.txt)
-* PHASE -> [DWD phase ID](https://github.com/JKI-GDM/fPHASE/blob/master/input/NamesPhase.txt)
+* PLANT -> [DWD crop type ID](https://github.com/JKI-GDM/PhaseR/blob/master/input/NamesPlant.txt)
+* PHASE -> [DWD phase ID](https://github.com/JKI-GDM/PhaseR/blob/master/input/NamesPhase.txt)
 * SHP.DIR-> directory with filtered phenological observations (result from function [fFilterAssessment](https://github.com/JKI-GDM/fPHASE/wiki/fFilterAssessment)
 * SHP.EPSG
 * DEM.DIR -> directory of digital elevation model (DEM) file
