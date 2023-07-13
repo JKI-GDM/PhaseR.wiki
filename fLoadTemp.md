@@ -5,7 +5,7 @@ Load interpolated temperature data for a specific vegetation period
 * For summer crops, the year-specific temperatures are extracted. Winter crops also consider the temperatures of the previous year.
 
 ## Source
-https://github.com/JKI-GDM/fPHASE/blob/master/function/fLoadTemp.R
+https://github.com/JKI-GDM/PhaseR/blob/master/function/fLoadTemp.R
 
 ## Parameters
 * PHASE.STATION -> result from function [fPhaseStation](https://github.com/JKI-GDM/fPHASE/wiki/fPhaseStation)
