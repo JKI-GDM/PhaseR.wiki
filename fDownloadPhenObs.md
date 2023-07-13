@@ -4,7 +4,7 @@ Download [phenological observations](https://github.com/JKI-GDM/fPHASE/blob/mast
 https://github.com/JKI-GDM/PhaseR/blob/master/function/fDownloadPhenObs.R
 
 ## Parameters
-* PLANT -> DWD [crop type ID](https://github.com/JKI-GDM/fPHASE/blob/master/_input/AvailablePhases.txt)
+* PLANT -> DWD [crop type ID](https://github.com/JKI-GDM/PhaseR/blob/master/_input/AvailablePhases.txt)
 * URL -> [URL](https://opendata.dwd.de/climate_environment/CDC/observations_germany/phenology/) from where current and historical as well as annual and immediate phenological reports can be downloaded 
 * annual=TRUE -> download of annual (TRUE) or immediate reports (FALSE)
 * OUT.DIR -> directory of resulting observation data sets
