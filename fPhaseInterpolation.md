@@ -6,7 +6,7 @@ https://github.com/JKI-GDM/PhaseR/blob/master/function/fPhaseInterpolation.R
 ## Parameters
 * PLANT -> [DWD crop type ID](https://github.com/JKI-GDM/PhaseR/blob/master/input/NamesPlant.txt)
 * PHASE -> [DWD phase ID](https://github.com/JKI-GDM/PhaseR/blob/master/input/NamesPhase.txt)
-* SHP.DIR-> directory with filtered phenological observations (result from function [fFilterAssessment](https://github.com/JKI-GDM/fPHASE/wiki/fFilterAssessment)
+* SHP.DIR-> directory with filtered phenological observations (result from function [fFilterAssessment](https://github.com/JKI-GDM/PhaseR/wiki/fFilterAssessment)
 * SHP.EPSG
 * DEM.DIR -> directory of digital elevation model (DEM) file
 * DEM.GRID
@@ -24,8 +24,8 @@ https://github.com/JKI-GDM/PhaseR/blob/master/function/fPhaseInterpolation.R
   - LAT -> Latitude ([EPSG 4326](https://spatialreference.org/ref/epsg/4326/))
   - STATION_ID -> ID of a phenological observation station
   - YEAR -> year of observation
-  - PHASE -> [DWD phase ID](https://github.com/JKI-GDM/fPHASE/blob/master/input/NamesPhase.txt)
-  - PLANT -> [DWD crop type ID](https://github.com/JKI-GDM/fPHASE/blob/master/input/NamesPlant.txt)
+  - PHASE -> [DWD phase ID](https://github.com/JKI-GDM/PhaseR/blob/master/input/NamesPhase.txt)
+  - PLANT -> [DWD crop type ID](https://github.com/JKI-GDM/PhaseR/blob/master/input/NamesPlant.txt)
   - DATE -> date of a beginning phenological phase
   - DOY ->  day of the year of a beginning phenological phase
   - DOY_start -> starting DOY, from which temperature sums are calculated
